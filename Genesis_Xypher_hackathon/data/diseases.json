@@ -1,0 +1,62 @@
+[
+  {
+    "id": 1,
+    "name": "Tomato Blight",
+    "crops": "Tomatoes, Potatoes",
+    "symptoms": "Brown spots on leaves, white mold under leaves in humid conditions, rapid wilting",
+    "prevention": "Rotate crops, ensure good air circulation, water at base of plants, use resistant varieties",
+    "treatment": "Remove affected plants, apply copper-based fungicides, use baking soda spray",
+    "severity": "high",
+    "info": "Thrives in warm, humid conditions. Can destroy entire crops if not controlled."
+  },
+  {
+    "id": 2,
+    "name": "Powdery Mildew",
+    "crops": "Squash, Cucumbers, Grapes",
+    "symptoms": "White powdery spots on leaves and stems, yellowing leaves, distorted growth",
+    "prevention": "Plant resistant varieties, space plants properly, avoid overhead watering",
+    "treatment": "Apply sulfur or potassium bicarbonate-based fungicides, milk spray solution",
+    "severity": "medium",
+    "info": "Common in warm, dry climates with high humidity levels at night."
+  },
+  {
+    "id": 3,
+    "name": "Root Rot",
+    "crops": "Various crops",
+    "symptoms": "Wilting, yellowing leaves, brown mushy roots, stunted growth",
+    "prevention": "Improve soil drainage, avoid overwatering, rotate crops, use clean equipment",
+    "treatment": "Remove affected plants, apply fungicide to soil, improve drainage",
+    "severity": "high",
+    "info": "Caused by various soil-borne fungi. Often fatal to plants if not addressed early."
+  },
+  {
+    "id": 4,
+    "name": "Leaf Spot",
+    "crops": "Lettuce, Brassicas, Tomatoes",
+    "symptoms": "Circular brown spots with yellow halos on leaves, premature leaf drop",
+    "prevention": "Water in morning, space plants adequately, remove plant debris, rotate crops",
+    "treatment": "Apply copper fungicide, remove severely infected leaves, use baking soda spray",
+    "severity": "medium",
+    "info": "Spread by water splash. Can significantly reduce yield if left untreated."
+  },
+  {
+    "id": 5,
+    "name": "Corn Smut",
+    "crops": "Corn",
+    "symptoms": "Swollen, distorted kernels with black powdery spores, galls on ears",
+    "prevention": "Plant resistant varieties, avoid wounding plants, rotate crops",
+    "treatment": "Remove and destroy infected ears before spores rupture, fungicide application",
+    "severity": "low",
+    "info": "Considered a delicacy in some cultures (huitlacoche)."
+  },
+  {
+    "id": 6,
+    "name": "Rice Blast",
+    "crops": "Rice",
+    "symptoms": "Diamond-shaped lesions on leaves, collar rot, node rot, panicle blight",
+    "prevention": "Use resistant varieties, avoid excess nitrogen, maintain proper water levels",
+    "treatment": "Apply fungicides like tricyclazole, proper field sanitation",
+    "severity": "high",
+    "info": "One of the most destructive diseases of rice worldwide."
+  }
+]
